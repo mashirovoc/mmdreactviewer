@@ -1,4 +1,4 @@
-import{Q as r}from"./index-CJ3JKCMO.js";const e="mmdOutlinePixelShader",n=`
+import{Q as r}from"./index-BtSUGZpQ.js";const e="mmdOutlinePixelShader",n=`
 uniform color: vec4f;
 #ifdef ALPHATEST
 varying vUV: vec2;var diffuseSamplerSampler: sampler;var diffuseSampler: texture_2d<f32>;

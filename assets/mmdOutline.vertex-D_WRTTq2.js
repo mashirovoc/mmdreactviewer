@@ -1,4 +1,4 @@
-import{Q as i}from"./index-CJ3JKCMO.js";const e="mmdOutlineVertexShader",n=`
+import{Q as i}from"./index-BtSUGZpQ.js";const e="mmdOutlineVertexShader",n=`
 attribute position: vec3f;attribute normal: vec3f;
 #include<bonesDeclaration>
 #include<bakedVertexAnimationDeclaration>
